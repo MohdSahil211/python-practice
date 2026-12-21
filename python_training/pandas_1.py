@@ -82,6 +82,7 @@
 
 # print(df["calories"])
 
+# MAX Rows------------
 # import pandas as pd
 # pd.options.display.max_rows = 9999
 
@@ -91,43 +92,85 @@
 
 # print(pd.options.display.max_rows)
 
-import pandas as pd
+# JSON-------------
+# import pandas as pd
 
-data = {
-  "Duration":{
-    "0":60,
-    "1":60,
-    "2":60,
-    "3":45,
-    "4":45,
-    "5":60
-  },
-  "Pulse":{
-    "0":110,
-    "1":117,
-    "2":103,
-    "3":109,
-    "4":117,
-    "5":102
-  },
-  "Maxpulse":{
-    "0":130,
-    "1":145,
-    "2":135,
-    "3":175,
-    "4":148,
-    "5":127
-  },
-  "Calories":{
-    "0":409,
-    "1":479,
-    "2":340,
-    "3":282,
-    "4":406,
-    "5":300
-  }
-}
+# data = {
+#   "Duration":{
+#     "0":60,
+#     "1":60,
+#     "2":60,
+#     "3":45,
+#     "4":45,
+#     "5":60
+#   },
+#   "Pulse":{
+#     "0":110,
+#     "1":117,
+#     "2":103,
+#     "3":109,
+#     "4":117,
+#     "5":102
+#   },
+#   "Maxpulse":{
+#     "0":130,
+#     "1":145,
+#     "2":135,
+#     "3":175,
+#     "4":148,
+#     "5":127
+#   },
+#   "Calories":{
+#     "0":409,
+#     "1":479,
+#     "2":340,
+#     "3":282,
+#     "4":406,
+#     "5":300
+#   }
+# }
 
-df = pd.DataFrame(data)
+# df = pd.DataFrame(data)
 
-print(df) 
+# print(df) 
+
+# writing a CSV file
+# import pandas as pd
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus"],
+#   "age": [32, 28, 45]
+# }
+
+# df = pd.DataFrame(data)
+
+# df.to_csv("people.csv")
+# # print(df.to_csv())
+# print(df.to_csv(index=False)) #removes the index in the output
+
+# Head Tail Info
+# import pandas as pd
+
+# df = pd.read_csv('data.csv')
+
+# print(df.head(10))
+# print(df.tail(10))
+# df.info()
+
+# Statics---------
+# Describe the Data----------------
+# import pandas as pd
+
+# df = pd.read_csv('data.csv')
+
+# print(df.describe())
+
+#UNIQUE-------------
+# Return the different durations:
+# import pandas as pd
+
+# df = pd.read_csv('data.csv')
+
+# print(df["Duration"].unique())
+# #nunique  Return the number of different durations:------------
+# print(df["Duration"].unique())
