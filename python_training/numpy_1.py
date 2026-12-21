@@ -81,24 +81,3 @@
 # # [[ 6,  8],
 # #  [10, 12]]
 
-import pandas as pd
-
-# 1. From a dictionary of lists (keys = column names)
-df1 = pd.DataFrame({
-    "name":  ["Amit", "Riya", "Neha"],
-    "marks": [85, 92, 78]
-})
-
-myvar = pd.Series(df1['marks'])
-
-print(myvar[0]) 
-
-# 2. From a list of dictionaries (very common with JSON / API data!)
-# df2 = pd.DataFrame([
-#     {"name": "Amit", "marks": 85},
-#     {"name": "Riya", "marks": 92}
-# ])
-
-print(df1)
-
-a=10
