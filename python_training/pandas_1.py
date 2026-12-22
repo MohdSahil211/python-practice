@@ -173,4 +173,139 @@
 
 # print(df["Duration"].unique())
 # #nunique  Return the number of different durations:------------
-# print(df["Duration"].unique())
+# print(df["Duration"].nunique())
+
+# SELECT COLUMN FROM DATA FRAME-----------------
+# import pandas as pd
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus", "Lene"],
+#   "age": [32, 28, 45, 39],
+#   "duration": [60, 45, 30, 60],
+#   "calories": [409, 282, 195, 374]
+# }
+
+# df = pd.DataFrame(data)
+
+# print(df[["name", "calories"]])
+
+# Select Columns From a File--------------------------
+# import pandas as pd
+
+# df = pd.read_csv('data.csv')
+
+# x = df[["Duration", "Calories"]]
+# print(x.head())
+
+# comparison operator==------------------
+# import pandas as pd
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus", "Lene"],
+#   "age": [32, 28, 45, 39],
+#   "duration": [60, 45, 30, 60],
+#   "calories": [409, 282, 195, 374]
+# }
+
+# df = pd.DataFrame(data)
+
+# print(df[df["duration"] == 45])
+
+# RENAME--------------------
+# import pandas as pd
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus", "Lene"],
+#   "age": [32, 28, 45, 39],
+#   "duration": [60, 45, 30, 60],
+#   "calories": [409, 282, 195, 374]
+# }
+
+# df = pd.DataFrame(data)
+
+# newdf = df.rename(columns={"duration": "minutes"})
+
+# print(newdf) #newdata frame
+
+# RENAME THE ORIGINAL DF-----------------
+# import pandas as pd
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus", "Lene"],
+#   "age": [32, 28, 45, 39],
+#   "duration": [60, 45, 30, 60],
+#   "calories": [409, 282, 195, 374]
+# }
+
+# df = pd.DataFrame(data)
+
+# df = df.rename(columns={"duration": "minutes"})
+
+# print(df)
+
+# ALL COLUMN NAMES-------------------
+# import pandas as pd
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus", "Lene"],
+#   "age": [32, 28, 45, 39],
+#   "duration": [60, 45, 30, 60],
+#   "calories": [409, 282, 195, 374]
+# }
+
+# df = pd.DataFrame(data)
+
+# new_names = ["Name", "Age", "Time", "Calories"]
+
+# df.columns = new_names
+
+# print(df)
+
+# SET INDEX-----------------
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus", "Lene"],
+#   "age": [32, 28, 45, 39],
+#   "duration": [60, 45, 30, 60],
+#   "calories": [409, 282, 195, 374]
+# }
+
+# df = pd.DataFrame(data)
+
+# df = df.set_index("name")
+
+# print(df.loc["Linus"])
+
+# RESET THE INDEX NO AFTER SORTING----------------
+# import pandas as pd
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus", "Lene"],
+#   "age": [32, 28, 45, 39],
+#   "duration": [60, 45, 30, 60],
+#   "calories": [409, 282, 195, 374]
+# }
+
+# df = pd.DataFrame(data)
+
+# df = df[df["age"] > 30]
+# df = df.reset_index(drop=True)
+
+# print(df)
+
+# TO CONVERT THE DATA TYPE------------------
+# import pandas as pd
+
+# data = {
+#   "name": ["Emil", "Tobias", "Linus", "Lene"],
+#   "age": ["32", "28", "45", "39"],
+#   "duration": [60, 45, 30, 60],
+#   "calories": [409.1, 282.4, 195.1, 374.0]
+# }
+
+# df = pd.DataFrame(data)
+
+# df["duration"] = df["duration"].astype("str")
+
+# print(df["duration"].sum())
+
